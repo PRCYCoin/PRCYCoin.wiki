@@ -6,7 +6,7 @@ https://linktr.ee/PRivaCYcoin
 
 Check out our own PRivaCY swap portal
 
-http://privacydex.io/
+https://privacydex.io/
 
 
 
