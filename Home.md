@@ -1,5 +1,8 @@
 Welcome to the PRivaCY Coin wiki!
 
+Introducing PRivaCY Coin -- Privacy is YOUR Right! (C) 
+
+[Watch the interview with our CTO here](https://youtu.be/qujNfmxhoEw) 
 
 
 https://linktr.ee/PRivaCYcoin
