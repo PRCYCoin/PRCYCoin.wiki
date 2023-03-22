@@ -1,4 +1,4 @@
-**How to update your wallet to v2.0.0.2** 🤔💡
+**How to update your wallet to v2.0.0.6** 🤔💡
 
 1️⃣ Make sure you've backed up your wallet.dat file and written down your Mnemonic Phrase, then close the wallet.
 
@@ -6,7 +6,7 @@
 
 Mac: Go to Macintosh HD/⁨Users/⁨Username/⁨Library/⁨Applications/⁨PRCYcoin⁩
 
-3️⃣ Download the v2.0.0.2 wallet from here: [PRivaCY Wallets](https://github.com/PRCYCoin/PRCYCoin/releases) and open the zip file
+3️⃣ Download the v2.0.0.6 wallet from here: [PRivaCY Wallets](https://github.com/PRCYCoin/PRCYCoin/releases) and open the zip file
 
 4️⃣ Copy the prcycoin-qt.exe/prcycoin-qt file and paste or place it over your current file.
 
